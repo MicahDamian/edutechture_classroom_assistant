@@ -1,0 +1,12 @@
+# Node
+backend/node_modules/
+backend/.env
+
+# Flutter
+.dart_tool/
+build/
+ios/Pods/
+android/.gradle/
+
+# Misc
+.env
